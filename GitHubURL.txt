@@ -1,0 +1,1 @@
+https://github.com/obladaetplayersclub/task6-static-analysis-ci
