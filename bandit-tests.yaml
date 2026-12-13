@@ -1,0 +1,4 @@
+# Pytest uses assert statements as test oracles. Only test modules match.
+assert_used:
+  skips:
+    - "*/Test*.py"
